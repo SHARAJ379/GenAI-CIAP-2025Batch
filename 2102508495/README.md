@@ -1,6 +1,7 @@
 Name: Sharaj R Shetty  
 USN: 2102508495  
-Live app: https://parcel-tracking-dusky.vercel.app
+Live app: https://parcel-tracking-dusky.vercel.app  
+Report: [PDF](./report/2102508495_Sharaj_R_Shetty_CIA-P_Report.pdf) · [DOCX](./report/2102508495_Sharaj_R_Shetty_CIA-P_Report.docx)
 
 # Parcel Tracking Assistant
 
